@@ -1,0 +1,15 @@
+{
+  "domain": "FISINT \u2014 Foreign Instrumentation Signals Intelligence (IRIG-106 PCM/FM)",
+  "sample_rate_hz": 2000000.0,
+  "true_cfo_hz": 42500.0,
+  "estimated_cfo_hz": 41680.31,
+  "cfo_error_hz": 819.69,
+  "total_bits_demodulated": 5120,
+  "bit_errors": 0,
+  "frames_locked": 40,
+  "subcarriers_detected_khz": [
+    180.0,
+    260.0
+  ],
+  "decommutated_channels_verified": true
+}
