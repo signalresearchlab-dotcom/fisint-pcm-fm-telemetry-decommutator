@@ -4,3 +4,11 @@ An industrial-grade **Foreign Instrumentation Signals Intelligence (FISINT)** ba
 
 ## FISINT Aerospace Telemetry Forensics Dashboard
 ![FISINT Dashboard](results/fisint_telemetry_dashboard.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
